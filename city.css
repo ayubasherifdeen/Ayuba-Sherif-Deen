@@ -1,0 +1,48 @@
+body{
+    background-color:rgba(234, 230, 14, 0.388);;
+    padding-top: 20px;
+    padding-bottom:20px ;
+
+
+}
+.content{
+    background-color: white;
+    padding:20px;
+    width:50% ;
+    margin:auto;
+   box-shadow:5px 12px 15px  ;
+}
+
+.city-image {
+    margin: auto;
+}
+
+.city-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;   /* rounded edges */
+    display: block;
+}
+
+
+.dream-city{
+    margin-top:50px;
+    position: relative;
+    top: 10px;
+    background-color: rgba(255, 247, 0, 0.694);
+    padding:10px;
+    color:black;
+    border-radius: 10px;
+    font-family:cursive;
+    display: inline-block; 
+}
+
+a{
+    color:rgba(234, 40, 14, 0.928);
+    font-family: 'Courier New', Courier, monospace;
+    text-decoration: none;
+}
+
+p{
+    line-height:25px;
+}
